@@ -1,0 +1,38 @@
+{
+ "as_of": "2026-12-24",
+ "lights": {
+  "spy_trend": {
+   "name": "The market is below its 200-day average",
+   "state": "off"
+  },
+  "vix": {
+   "name": "Other investors are afraid",
+   "state": "off"
+  },
+  "credit": {
+   "name": "Lenders are nervous",
+   "state": "off"
+  },
+  "fed": {
+   "name": "Fed raising rates",
+   "state": "on"
+  },
+  "inflation": {
+   "name": "Inflation high and rising",
+   "state": "off"
+  },
+  "curve": {
+   "name": "Yield curve inverted",
+   "state": "off"
+  }
+ },
+ "deepest": 10,
+ "at_high": false,
+ "high_date": "2026-10-06",
+ "clock": {
+  "type": 4,
+  "name": "Steady downtrend"
+ },
+ "since": "2026-12-23",
+ "changes": []
+}
